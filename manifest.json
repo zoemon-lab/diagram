@@ -1,0 +1,27 @@
+{
+  "name": "ダイヤグラム｜道のりと時間のグラフ",
+  "short_name": "ダイヤグラム",
+  "description": "最大4人（台）について、出発時刻・出発地点と「分速○m で○分」「○分休む」の区間を並べると、横軸が時間・縦軸が道のりのグラフをかきます。2人のグラフの交点から『何分後に、家から何mの地点で、出会う（追いつく）か』を自動で計算。時刻スライダ",
+  "id": "/diagram/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
